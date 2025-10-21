@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Note+Sans&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family:'Note Sans', sans-serif;
+  background:#201b2c;
+  color:#77ffc0;
+  width:100vw;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* telas */
+.screen { width:100%; min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; transition: opacity 0.5s ease, transform 0.5s ease; }
+#project-screen { display:none; }
+
+/* login */
+.main-login { display:flex; width:90%; max-width:1200px; flex-wrap:wrap; justify-content:center; align-items:center; gap:20px; padding:30px 0; }
+.left-login, .right-login { flex:1 1 300px; display:flex; justify-content:center; align-items:center; flex-direction:column; text-align:center; }
+.left-login h1 { color:#77ffc0; }
+
+.card-login {
+  width:100%; max-width:360px;
+  background:#2f2841; border-radius:18px; padding:22px;
+  display:flex; flex-direction:column; align-items:center;
+  box-shadow:0px 12px 40px rgba(0,0,0,0.35);
+}
+.card-login h1 { color:#00ff88; margin-bottom:12px; }
+
+.textfield { width:100%; margin:10px 0; display:flex; flex-direction:column; }
+.textfield label { color:#f0ffffde; margin-bottom:8px; font-size:0.95rem; }
+.textfield input {
+  width:100%; padding:12px; border:none; border-radius:10px;
+  background:#514869; color:#f0ffffde; font-size:14px;
+  box-shadow:0px 8px 30px rgba(0,0,0,0.35); outline:none;
+}
+
+.hint { margin-top:6px; color:#c6fbd6; font-size:0.85rem; opacity:0.9; }
+
+.error { height:20px; margin-top:6px; color:#ffb3b3; font-weight:700; font-size:0.9rem; opacity:0; transition: opacity 0.25s; }
+
+/* botões */
+.btn-login {
+  width:100%; padding:12px 0; margin:12px 0; border:none; border-radius:12px;
+  text-transform:uppercase; font-weight:800; letter-spacing:2px;
+  color:#2b134b; background: linear-gradient(90deg,#00ff88,#00e676);
+  cursor:pointer; box-shadow:0px 8px 30px rgba(0,255,136,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-login:hover { transform: translateY(-4px); box-shadow:0px 14px 40px rgba(0,255,136,0.12); }
+.btn-login:active { transform: translateY(-2px); }
+
+.skip-btn {
+  background:#ff8c00; color:#201b2c; animation:pulse 3s infinite;
+  box-shadow:0px 6px 18px rgba(255, 255, 255, 0.12);
+}
+@keyframes pulse { 0%,100%{ transform:scale(1);} 50%{ transform:scale(1.03);} }
+
+/* projeto */
+header { width:100%; height:120px; padding:15px 0; background:transparent; }
+.center { display:flex; justify-content:space-between; align-items:center; max-width:1280px; margin:0 auto; padding:0 2%; width:100%; }
+.logo img { width:90px; }
+.menu a { color:#FFD700; text-decoration:none; font-weight:bold; margin-left:20px; font-size:16px; transition:0.25s; }
+.menu a:hover { color:#fff; }
+.menu .btn-app { padding:8px 14px; border:2px solid #FFD700; border-radius:8px; }
+.menu .btn-app:hover { background:#FFD700; color:#2e004f; }
+
+section.sobre {
+  min-height: calc(100vh - 120px); display:flex; align-items:center; justify-content:center;
+  flex-direction:column; text-align:center; padding:20px; position:relative; gap:18px; opacity:1;
+}
+.texto-sobre { max-width:680px; }
+.texto-sobre h1 { font-size:40px; margin-bottom:12px; color:#77ffc0; }
+.texto-sobre p { font-size:17px; margin-bottom:18px; color:#e6f8ef; line-height:1.5; }
+.texto-sobre h2 { font-size:20px; margin-bottom:8px; color:#cffece; }
+.texto-sobre ul { list-style:none; padding:0; color:#f6fef6; }
+.texto-sobre ul li { font-size:16px; margin:6px 0; }
+
+.extras { width:420px; height:420px; border-radius:50%; background:rgba(255, 255, 255, 0.08); display:flex; align-items:center; justify-content:center; }
+.extras img { width:320px; }
+
+/* utilitários */
+.hidden { opacity:0; transform:translateY(20px); pointer-events:none; }
+.show { opacity:1; transform:translateY(0); }
+
+/* shake */
+@keyframes shake { 0%{ transform:translateX(0); } 25%{ transform:translateX(-8px);} 50%{ transform:translateX(8px);} 75%{ transform:translateX(-6px);} 100%{ transform:translateX(0);} }
+.card-login.shake { animation: shake 400ms ease; }
+
+/* responsivo */
+@media (max-width:768px) {
+  .main-login { width:95%; padding:18px 0; gap:12px; }
+  .left-login, .right-login { width:100%; }
+  .card-login { width:100%; padding:18px; max-width:420px; }
+  .texto-sobre h1 { font-size:32px; }
+  .texto-sobre p, .texto-sobre ul li { font-size:15px; }
+  .extras { width:300px; height:300px; }
+  .extras img { width:240px; }
+  .btn-login { font-size:14px; padding:11px 0; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

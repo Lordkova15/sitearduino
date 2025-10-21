@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ASM Cats - Login + Projeto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TELA DE LOGIN -->
+  <div id="login-screen" class="screen">
+    <div class="main-login">
+      <div class="left-login">
+        <h1>Faça Login<br>Entre Para Nosso Time</h1>
+      </div>
+
+      <div class="right-login">
+        <div class="card-login" id="card-login">
+          <h1>LOGIN</h1>
+
+          <div class="textfield">
+            <label for="usuario">Usuário</label>
+            <input id="usuario" type="text" name="usuario" placeholder="usuario" autocomplete="off" />
+          </div>
+
+          <div class="textfield">
+            <label for="senha">Senha</label>
+            <input id="senha" type="password" name="senha" placeholder="senha" autocomplete="off" />
+          </div>
+
+          <div class="error" id="login-error" aria-live="polite"></div>
+
+          <button id="login-btn" class="btn-login">Login</button>
+          <button id="skip-btn" class="btn-login skip-btn">Pular Login</button>
+
+          <div class="hint">Teste: usuário <strong>aa</strong> / senha <strong>aa</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TELA DO PROJETO -->
+  <div id="project-screen" class="screen" aria-hidden="true">
+    <header>
+      <div class="center">
+        <div class="logo"><img src="assets/logo.png" alt="Gato" /></div>
+        <nav class="menu">
+          
+          
+          <a href="https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal" target="_blank" class="btn-app">Testar App</a>
+        
+        </nav>
+      </div>
+    </header>
+
+    <section class="sobre">
+      <div class="texto-sobre">
+        <h1>ASM CATS</h1>
+        <p>
+          Não é apenas um brinquedo. É tecnologia que entende, conecta e diverte. Um Arduino Mega, Bluetooth, e um site se unem para transformar momentos comuns em pura magia. Para o gato, estímulo e diversão. Para o dono, controle e encantamento.
+           Simples. Inteligente. Inesquecível.
+        </p>
+
+        <h2>Comandos Disponíveis:</h2>
+        <ul>
+          <li><strong>play</strong> → Liga o sistema</li>
+          <li><strong>off</strong> → Desliga o sistema</li>
+          <li><strong>+ - *</strong> → Faz contas matemáticas</li>
+          <li><strong>off leds</strong> → Desliga os LEDs</li>
+        </ul>
+      </div>
+
+      <div class="extras">
+        <img src="assets/img1.png" alt="Arduino Mega" />
+      </div>
+    </section>
+  </div>
+
+  <!-- carregar o JS no fim do body (IMPORTANTE) -->
+  <script src="codigo.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
